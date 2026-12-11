@@ -1,5 +1,16 @@
 # Instructions for AI agents
 
+## Before opening or updating a pull request
+
+1. Read .github/PULL_REQUEST_TEMPLATE.md.
+2. Read doc/src/contributing/pull-request-guidelines.rst.
+3. Read doc/src/contributing/ai-generated-code-policy.rst.
+4. Preserve every heading in the PR template.
+5. Do not include issue numbers in the PR title.
+6. Require the contributor to write the PR description.
+7. Verify that AI usage is properly disclosed.
+8. Do not open the PR until these requirements are satisfied.
+
 ## Opening pull requests
 
 When opening a PR for this repo (sympy/sympy), always account for AI usage as
